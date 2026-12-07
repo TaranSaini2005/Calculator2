@@ -1,1 +1,1 @@
-A simple calculator console built with C# .NET.
+A Console Calculator App built in C#/.NET using Microsoft’s Documentation. Key learnings and skills: multiple projects in a solution, writing to files, debugging, and following written documentation. 
